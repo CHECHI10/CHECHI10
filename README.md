@@ -1,16 +1,60 @@
-## Hi there 👋
+# Hi, I'm Rohit Choudhary 
 
-<!--
-**CHECHI10/CHECHI10** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## --> Full Stack Developer
 
-Here are some ideas to get you started:
+I'm a B.Tech graduate in Electronics & Communication Engineering with a strong interest in full-stack web development.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I primarily build web applications using the MERN stack and enjoy designing REST APIs, implementing secure authentication, and solving Data Structures & Algorithms problems in C++.
+
+---
+
+## --> Tech Stack
+
+### Frontend
+- React.js
+- JavaScript
+- HTML5
+- CSS3
+- Tailwind CSS
+
+### Backend
+- Node.js
+- Express.js
+- REST APIs
+- JWT Authentication
+
+### Database
+- MongoDB
+- MySQL
+
+### Tools
+- Git
+- GitHub
+- Postman
+- VS Code
+
+---
+
+## --> Featured Projects
+
+### 🎵 SoundSphere
+A full-stack MERN music streaming platform featuring artist and listener roles, secure JWT authentication, playlists, album management, and ImageKit integration.
+
+🔗 Live Demo: https://soundsphere-orpin.vercel.app/
+
+🔗 Repository: https://github.com/CHECHI10/soundsphere
+
+---
+
+### 📊 CodeTrackr
+A MERN application for tracking Data Structures & Algorithms progress with JWT authentication, CRUD operations, and an interactive dashboard.
+
+🔗 Repository: https://github.com/CHECHI10/codeTrackr
+
+---
+
+## --> Connect With Me
+
+- LinkedIn: https://www.linkedin.com/in/rohit-choudhary01
+- GitHub: https://github.com/CHECHI10
+- Email: rohitchechi10@gmail.com
