@@ -37,19 +37,20 @@ I primarily build web applications using the MERN stack and enjoy designing REST
 
 ## --> Featured Projects
 
-### 🎵 SoundSphere
+### SoundSphere
 A full-stack MERN music streaming platform featuring artist and listener roles, secure JWT authentication, playlists, album management, and ImageKit integration.
 
-🔗 Live Demo: https://soundsphere-orpin.vercel.app/
+Live Demo: https://soundsphere-orpin.vercel.app/
 
-🔗 Repository: https://github.com/CHECHI10/soundsphere
+Repository: https://github.com/CHECHI10/soundsphere
 
 ---
 
-### 📊 CodeTrackr
+### CodeTrackr
 A MERN application for tracking Data Structures & Algorithms progress with JWT authentication, CRUD operations, and an interactive dashboard.
 
-🔗 Repository: https://github.com/CHECHI10/codeTrackr
+Live Demo: https://code-trackr.vercel.app
+Repository: https://github.com/CHECHI10/codeTrackr
 
 ---
 
